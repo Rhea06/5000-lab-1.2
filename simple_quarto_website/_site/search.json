@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Header One",
+    "section": "",
+    "text": "Text\n\nHeader Two\nText\n\nHeader Three\nText\n\n\nCode\nimport matplotlib.pyplot as plt\nx = [1, 2, 3, 4]\ny = [2, 4, 6, 8]\nplt.plot(x, y)\nplt.show()"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "simple quarto website",
+    "section": "",
+    "text": "Equations:\n\\(x = 1 + 2\\) \\[ y = mx + b \\]\n\n\n\n\n\nflowchart LR\nA[start here] --&gt; B[go here]\nB --&gt; C[you're done!]\n\n\n\n\n\n\n\nJohn, E. Roy, et al. “Observation learning in cats.” Science 159.3822 (1968): 1489-1491.\n\n\n\n\n\n\nfirst column\nsecond column\n\n\n\n\n\nDid you know that DC recives more rainfall than Seattle\nI did not\n\n\n\n\n\n“Houston, we have a problem”\n\nA citation: 2. John, E. Roy, et al. “Observation learning in cats.” Science 159.3822 (1968): 1489-1491\n\n\nFinally, I leave you with some beautiful media\n\n\n\n1\n\n\n\n\n\n\nLola the pug:"
+  },
+  {
+    "objectID": "index.html#hello-this-is-my-first-header",
+    "href": "index.html#hello-this-is-my-first-header",
+    "title": "simple quarto website",
+    "section": "",
+    "text": "Equations:\n\\(x = 1 + 2\\) \\[ y = mx + b \\]\n\n\n\n\n\nflowchart LR\nA[start here] --&gt; B[go here]\nB --&gt; C[you're done!]\n\n\n\n\n\n\n\nJohn, E. Roy, et al. “Observation learning in cats.” Science 159.3822 (1968): 1489-1491.\n\n\n\n\n\n\nfirst column\nsecond column\n\n\n\n\n\nDid you know that DC recives more rainfall than Seattle\nI did not\n\n\n\n\n\n“Houston, we have a problem”\n\nA citation: 2. John, E. Roy, et al. “Observation learning in cats.” Science 159.3822 (1968): 1489-1491\n\n\nFinally, I leave you with some beautiful media\n\n\n\n1\n\n\n\n\n\n\nLola the pug:"
+  },
+  {
+    "objectID": "index.html#footnotes",
+    "href": "index.html#footnotes",
+    "title": "simple quarto website",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nLive footage of me after I finish this assignment↩︎"
+  },
+  {
+    "objectID": "slides/slides.html#cat-one",
+    "href": "slides/slides.html#cat-one",
+    "title": "Slides",
+    "section": "Cat One",
+    "text": "Cat One"
+  },
+  {
+    "objectID": "slides/slides.html#cat-two",
+    "href": "slides/slides.html#cat-two",
+    "title": "Slides",
+    "section": "Cat Two",
+    "text": "Cat Two"
+  },
+  {
+    "objectID": "slides/slides.html#other-requirements",
+    "href": "slides/slides.html#other-requirements",
+    "title": "Slides",
+    "section": "Other requirements",
+    "text": "Other requirements\n\nJohn, E. Roy, et al. “Observation learning in cats.” Science 159.3822 (1968): 1489-1491."
+  }
+]

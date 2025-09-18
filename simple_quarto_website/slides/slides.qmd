@@ -1,0 +1,29 @@
+---
+title: Slides
+author: Rhea Kumar
+format: revealjs
+code-fold: true
+jupyter: python3
+---
+
+
+
+
+## Cat One
+![](/slides/IMG_3346.jpg)
+
+## Cat Two
+![](/slides/IMG_3348.jpg)
+
+
+## Other requirements 
+2. John, E. Roy, et al. "Observation learning in cats." Science 159.3822 (1968): 1489-1491.
+
+```{python}
+#| code-fold: true
+import matplotlib.pyplot as plt
+x = [1, 2, 3, 4]
+y = [2, 4, 6, 8]
+plt.plot(x, y)
+plt.show()
+```

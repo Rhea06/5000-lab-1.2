@@ -1,0 +1,54 @@
+---
+title: "simple quarto website"
+format:
+  html:
+    toc: true
+    toc-depth: 5
+
+
+    
+
+---
+
+
+## Hello, this is my first header 
+
+Equations:
+
+$x = 1 + 2$
+$$ y = mx + b $$
+```{mermaid}
+flowchart LR
+A[start here] --> B[go here]
+B --> C[you're done!]
+```
+
+2. John, E. Roy, et al. "Observation learning in cats." Science 159.3822 (1968): 1489-1491.
+
+### And this is my second one
+| first column | second column | 
+|:---|:---:|---:|
+| Did you know that DC recives more rainfall than Seattle | I did not|
+>"Houston, we have a problem"
+
+A citation: 
+2. John, E. Roy, et al. "Observation learning in cats." Science 159.3822 (1968): 1489-1491
+
+
+#### This is my third header
+Finally, I leave you with some beautiful media
+
+:::{layout-ncol=2} 
+![](/slides/IMG_3346.jpg)[^1]
+
+[^1]: Live footage of me after I finish this assignment 
+
+
+![](/slides/IMG_3348.jpg)
+:::
+
+
+Lola the pug: 
+{{< video https://www.youtube.com/watch?v=x2RJN9a_jdM >}}
+
+

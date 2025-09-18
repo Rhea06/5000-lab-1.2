@@ -1,0 +1,15 @@
+(base) rhea@MacBook-Air-2 simple_quarto_website % rm styles.css
+(base) rhea@MacBook-Air-2 simple_quarto_website % mkdir images
+(base) rhea@MacBook-Air-2 simple_quarto_website % mk dir slides
+zsh: command not found: mk
+(base) rhea@MacBook-Air-2 simple_quarto_website % mkdir slides
+(base) rhea@MacBook-Air-2 simple_quarto_website % quatro convert about.
+qmd
+zsh: command not found: quatro
+(base) rhea@MacBook-Air-2 simple_quarto_website % quarto convert about.qmd
+Converted to about.ipynb
+(base) rhea@MacBook-Air-2 simple_quarto_website % ls
+_quarto.yml     about.qmd       index.qmd       slides
+about.ipynb     images          reference.bib
+(base) rhea@MacBook-Air-2 simple_quarto_website % more reference.bib
+reference.bib (END)...skipping...
